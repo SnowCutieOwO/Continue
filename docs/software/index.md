@@ -10,71 +10,36 @@
 
 :::
 
-<Links
-  :grid="2"
-  :items="[
-    {
-      icon: { icon: 'logos:adobe-photoshop' },
-      name: 'Adobe PhotoShop',
-      desc: '包含版本：CC 2017 - 2026',
-      link: 'https://pan.quark.cn/s/e246acc5f741',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'logos:adobe-premiere' },
-      name: 'Adobe Premiere Pro',
-      desc: '包含版本：CC 2017 - 2026',
-      link: 'https://pan.quark.cn/s/37cc2eed2276',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'logos:adobe-illustrator' },
-      name: 'Adobe Illustrator',
-      desc: '包含版本：CC 2017 - 2026',
-      link: 'https://pan.quark.cn/s/655c8b90f8a6',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'logos:adobe-lightroom' },
-      name: 'Adobe Lightroom Classic',
-      desc: '包含版本：CC 2017 - 2026',
-      link: 'https://pan.quark.cn/s/faf3f7f403ed',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'logos:adobe-after-effects' },
-      name: 'Adobe After Effects',
-      desc: '包含版本：CC 2017 - 2026',
-      link: 'https://pan.quark.cn/s/f9ef6bca607d',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'logos:adobe-dreamweaver' },
-      name: 'Adobe Dreamweaver',
-      desc: '包含版本：CC 2017 - 2021',
-      link: 'https://pan.quark.cn/s/ae8a87e928fc',
-      linkText: '立即查看'
-    },
-    {
-      icon: { svg: `<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' fill='none' class='dimension-64-2025'><path id='Vector' d='M52.5223 0H11.4777C5.13875 0 0 5.13875 0 11.4777V52.5223C0 58.8613 5.13875 64 11.4777 64H52.5223C58.8613 64 64 58.8613 64 52.5223V11.4777C64 5.13875 58.8613 0 52.5223 0Z' fill='#1E3101' /><path id='Vector_2' d='M18.16 16.9883C26.7023 16.9883 33.7917 21.7879 33.7917 31.343C33.7917 40.4578 26.8785 46.4903 17.9398 46.4903H6.4032V16.9883H18.16ZM14.5932 39.4891H18.5562C22.2551 39.4891 24.941 36.4949 24.941 31.6512C24.941 26.3673 22.4311 23.9895 18.2921 23.9895H14.5932V39.4891Z' fill='#99E83F' /><path id='Vector_3' d='M36.5927 25.3545C39.5428 24.0775 43.4178 23.1089 47.6448 23.1089C54.382 23.1089 57.9926 26.4553 57.9926 32.664V46.4903H50.2869V33.1043C50.2869 30.6384 49.3181 29.3615 46.8964 29.3615C45.8395 29.3615 45.091 29.4936 44.2984 29.8459V46.4903H36.5927V25.3545Z' fill='#99E83F' /><defs><clipPath id='clip0_2210_5452'><rect width='64' height='64' fill='white' /></clipPath></defs></svg>` },
-      name: 'Adobe Dimension',
-      desc: '包含版本：CC 2018 - 2026',
-      link: 'https://pan.quark.cn/s/2bcfad9a0a7b',
-      linkText: '立即查看'
-    }, 
-    {
-      icon: { icon: 'logos:adobe-animate' },
-      name: 'Adobe Dreamweaver',
-      desc: '包含版本：CC 2017 - 2024',
-      link: 'https://pan.quark.cn/s/d7762fef71f5',
-      linkText: '立即查看'
-    },
-    {
-      icon: { icon: 'thesvg:cinema-4d' },
-      name: 'Maxon Cinema 4D',
-      desc: '包含版本：r18 - r26',
-      link: 'https://pan.quark.cn/s/901a0cc545e4',
-      linkText: '立即查看'
-    },
-  ]"
-/>
+|软件名称|下载链接|
+|---|---|
+|Adobe Series<ul><li>Adobe Acrobat Pro [CC2016-2026]</li><li>Adobe After Effects [CC2013-2027]</li><li>Adobe Animate [CC2015-2026]</li><li>Adobe Audition [CC2014-2027]</li><li>Adobe Bridge [CC2015-2027]</li><li>Adobe Character Animator [CC2017-2026]</li><li>Adobe Dimension [CC2018-2026]</li><li>Adobe Dreamweaver [CC2015-2021]</li><li>Adobe Fresco [2020-2026]</li><li>Adobe Illustrator [CC2013-2027]</li><li>Adobe InCopy [CC2017-2027]</li><li>Adobe InDesign [CC2017-2027]</li><li>Adobe Lightroom Classic [CC2014-2027]</li><li>Adobe Media Encoder [CC2014-2027]</li><li>Adobe Photoshop [CC2013-2027]</li><li>Adobe Prelude [CC2017-2022]</li><li>Adobe Premiere Pro [CC2014-2027]</li><li>Adobe Substance 3D Designer [2021-2026]</li><li>Adobe Substance 3D Modeler [2024-2026]</li><li>Adobe Substance 3D Painter [2021-2026]</li><li>Adobe Substance 3D Stager [2022-2026]</li><li>Adobe XD [CC2017-2026]</li></ul>Adobe 常用工具及相关资源<ul><li>Adobe Photoshop 笔刷包</li><li>Adobe 解限脚本 [支持 Windows/MacOS]</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/4c32a588f9ee)|
+|Autodesk Series<ul><li>Autodesk 3ds Max [2017-2027]</li><li>Autodesk AutoCAD [2017-2027]</li><li>Autodesk Inventor Pro [2017-2027]</li><li>Autodesk Maya [2017-2027]</li><li>Autodesk Revit [2017-2027]</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/b4ecf4065452)|
+|ANSYS Products [15-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/dbed0fb3e8bc)|
+|Altium Designer [6-10, 13-26]|[链接直达（夸克网盘）](https://pan.quark.cn/s/48d75f978eca)|
+|Davinci Resolve Studio [2018-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/84fb28190ea7)|
+|ChemDraw|[链接直达（夸克网盘）](https://pan.quark.cn/s/214be5af679f)|
+|CorelDRAW Graphics Suite [X4-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/0202694bdac0)|
+|DS Series<ul><li>DS SIMULIA CST Studio Suite [2015-2026]</li><li>DS Solidworks [2017-2026]</li><li>DSS CATIA</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/d18fab071f70)|
+|ENVI|/|
+|EViews [4-13]|[链接直达（夸克网盘）](https://pan.quark.cn/s/599e8478f9c7)|
+|Graphpad Prism [8-11]|[链接直达（夸克网盘）](https://pan.quark.cn/s/fbd81ec9d179)|
+|IBM SPSS Statistics [16-27]|[链接直达（夸克网盘）](https://pan.quark.cn/s/52e394ac357c)|
+|IDA Pro [2018-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/b78554104fca)|
+|MathType|[链接直达（夸克网盘）](https://pan.quark.cn/s/770eb5d68c89)|
+|Mathworks MATLAB [2010-2025]|[链接直达（夸克网盘）](https://pan.quark.cn/s/0e5a53c0928f)|
+|Maxon Cinema 4D [r17-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/901a0cc545e4)|
+|McNeel Rhinoceros [3-9]|[链接直达（夸克网盘）](https://pan.quark.cn/s/1de94f2cc590)|
+|Mentor Graphics ModelSim|/|
+|MSC Actran|/|
+|MultiSim [9-13]|[链接直达（夸克网盘）](https://pan.quark.cn/s/63c88adc3b55)|
+|Navicat Premium [15-18]|[链接直达（夸克网盘）](https://pan.quark.cn/s/7b63198102c1)|
+|OriginLab OriginPro|[链接直达（夸克网盘）](https://pan.quark.cn/s/438355e2010b)|
+|PDF Editor<ul><li>ABBYY FineReader</li><li>Foxin PDF Editor</li><li>Master PDF Editor</li><li>WPS PDF 独立版</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/b0dac014aab9)|
+|Proteus [2010-2026]|[链接直达（夸克网盘）](https://pan.quark.cn/s/d7c41c81d3d3)|
+|QSR Nvivo|[链接直达（夸克网盘）](https://pan.quark.cn/s/601e04975b61)|
+|Siemens NX|[链接直达（夸克网盘）](https://pan.quark.cn/s/f7901d9f9af8)|
+|SketchUp Pro [6-8, 13-26]|[链接直达（夸克网盘）](https://pan.quark.cn/s/e5f7659f299c)|
+|StataCorp Stata MP [9-18]|/|
+|Sybase Powerdesigner|/|
+|Wise Series<ul><li>Wise Care 365 Pro</li><li>Wise Data Recovery</li><li>Wise Disk Cleaner</li><li>Wise Program Uninstaller</li><li>Wise Registry Cleaner</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/24692db34adb)|
+|Wolfram Mathematica [13-15]|/|
