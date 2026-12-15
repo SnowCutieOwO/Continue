@@ -15,7 +15,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 50
           submodules: true
   
       - name: "setup pnpm"
@@ -31,6 +31,9 @@ jobs:
 
       - name: Build
         run: pnpm run docs:build
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+          VITEPRESS_BUILD_CONCURRENCY: "4"
 
       - name: Deploy
         uses: JamesIves/github-pages-deploy-action@v4

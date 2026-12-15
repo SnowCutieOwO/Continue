@@ -3,10 +3,11 @@ import footnote from 'markdown-it-footnote'
 import taskLists from 'markdown-it-task-checkbox'
 import tabsPlugin from '@red-asuka/vitepress-plugin-tabs'
 import mathjax3 from 'markdown-it-mathjax3'
-import { GitChangelog, GitChangelogMarkdownSection } from '@nolebase/vitepress-plugin-git-changelog/vite'
+import { GitChangelogMarkdownSection } from '@nolebase/vitepress-plugin-git-changelog/vite'
 import markdownItVideo from "@vrcd-community/markdown-it-video";
 import { groupIconMdPlugin, groupIconVitePlugin } from 'vitepress-plugin-group-icons';
 import CodeBlockPlugin from '../.vitepress/plugins/codeblock.mjs';
+import { GitChangelog } from './plugins/git-changelog.mjs';
 import { figure } from '@mdit/plugin-figure';
 import { attrs } from "@mdit/plugin-attrs";
 import { MermaidMarkdown, MermaidPlugin } from 'vitepress-plugin-mermaid';
@@ -105,6 +106,7 @@ const customElements = [
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   srcDir: 'docs/',
+  buildConcurrency: Number(process.env.VITEPRESS_BUILD_CONCURRENCY ?? 8),
   lang: 'zh-Hans',
   title: "Continue Project",
   description: "插件维基译文仓库",
@@ -191,6 +193,8 @@ export default defineConfig({
     },
     plugins: [
       GitChangelog({
+        include: ['docs/**/*.md'],
+        maxGitLogCount: 50,
         // 填写在此处填写您的仓库链接
         repoURL: () => 'https://github.com/SnowCutieOwO/Continue',
         mapAuthors: [
