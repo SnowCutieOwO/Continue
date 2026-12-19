@@ -39,7 +39,7 @@
 |QSR Nvivo|[链接直达（夸克网盘）](https://pan.quark.cn/s/601e04975b61)|
 |Siemens NX|[链接直达（夸克网盘）](https://pan.quark.cn/s/f7901d9f9af8)|
 |SketchUp Pro [6-8, 13-26]|[链接直达（夸克网盘）](https://pan.quark.cn/s/e5f7659f299c)|
-|StataCorp Stata MP [9-18]|/|
+|StataCorp Stata MP [9-19]|[链接直达（夸克网盘）](https://pan.quark.cn/s/a3ba9f93fb68)|
 |Sybase Powerdesigner|/|
 |Wise Series<ul><li>Wise Care 365 Pro</li><li>Wise Data Recovery</li><li>Wise Disk Cleaner</li><li>Wise Program Uninstaller</li><li>Wise Registry Cleaner</li></ul>|[链接直达（夸克网盘）](https://pan.quark.cn/s/24692db34adb)|
 |Wolfram Mathematica [13-15]|/|
